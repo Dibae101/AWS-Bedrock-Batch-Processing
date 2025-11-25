@@ -1,0 +1,10 @@
+{"recordId": "request-1", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "what is Cloud?"}]}}
+{"recordId": "request-2", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "Explain the concept of Machine Learning."}]}}
+{"recordId": "request-3", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "What are the benefits of using AI in healthcare?"}]}}
+{"recordId": "request-4", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "How does blockchain technology work?"}]}}
+{"recordId": "request-5", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "What is the difference between supervised and unsupervised learning?"}]}}
+{"recordId": "request-6", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "Describe the process of natural language processing."}]}}
+{"recordId": "request-7", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "What are the main components of a neural network?"}]}}
+{"recordId": "request-8", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "How can data privacy be ensured in AI applications?"}]}}
+{"recordId": "request-9", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "What is the role of big data in modern analytics?"}]}}
+{"recordId": "request-10", "modelInput": {"anthropic_version": "bedrock-2023-05-31", "max_tokens": 1024, "messages": [{"role": "user", "content": "Explain the concept of reinforcement learning."}]}}
